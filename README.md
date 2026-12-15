@@ -67,7 +67,4 @@ Please refer to the official dataset website for access and usage conditions.
 
 The complete source code and implementation details will be made available in this repository upon acceptance of the associated research manuscript.
 
-## Citation
-
-If you use this work in your research, please cite the associated publication once it becomes available.
 
