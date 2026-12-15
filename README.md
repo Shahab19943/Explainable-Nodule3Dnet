@@ -32,13 +32,13 @@ The overall methodology consists of the following stages:
 
 Qualitative performance of tuned segmentation results on different test samples, illustrating the agreement between ground-truth masks and predicted segmentation regions.
 
-![Qualitative Segmentation Results](patches.pdf)
+![Qualitative Segmentation Results](patches.png)
 
 ### 2. 3D Supervoxel-LIME Explanations
 
 3D Supervoxel-LIME explanations for representative Nodule3DNet test samples, highlighting the contributions of individual supervoxels to the model predictions.
 
-![3D Supervoxel-LIME Explanations](3D-lime_explanation.pdf)
+![3D Supervoxel-LIME Explanations](3D-lime_explanation.png)
 
 ### 3. Segmentation and Explainability Results
 
