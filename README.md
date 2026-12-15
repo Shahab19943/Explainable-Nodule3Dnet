@@ -28,7 +28,7 @@ The overall methodology consists of the following stages:
 
 ## Qualitative Results
 
-### 1. Qualitative Segmentation Performance
+### 1. Segmentation Performance
 
 Qualitative performance of tuned segmentation results on different test samples, illustrating the agreement between ground-truth masks and predicted segmentation regions.
 
