@@ -24,7 +24,7 @@ The overall methodology consists of the following stages:
 
 ### Methodology Diagram
 
-![Nodule3DNet Methodology](figures/methodology.png)
+![Nodule3DNet Methodology](methodology_Diagram.png)
 
 ## Qualitative Results
 
@@ -32,19 +32,19 @@ The overall methodology consists of the following stages:
 
 Qualitative performance of tuned segmentation results on different test samples, illustrating the agreement between ground-truth masks and predicted segmentation regions.
 
-![Qualitative Segmentation Results](figures/segmentation_results.png)
+![Qualitative Segmentation Results](patches.pdf)
 
 ### 2. 3D Supervoxel-LIME Explanations
 
 3D Supervoxel-LIME explanations for representative Nodule3DNet test samples, highlighting the contributions of individual supervoxels to the model predictions.
 
-![3D Supervoxel-LIME Explanations](figures/supervoxel_lime.png)
+![3D Supervoxel-LIME Explanations](3D-lime_explanation.pdf)
 
 ### 3. Segmentation and Explainability Results
 
 Segmentation results and corresponding 3D Supervoxel-LIME explanations for five representative test patches.
 
-![Combined Segmentation and Explainability Results](figures/combined_results.png)
+![Combined Segmentation and Explainability Results](segmentation_results.png)
 
 ## Dataset
 
@@ -71,6 +71,3 @@ The complete source code and implementation details will be made available in th
 
 If you use this work in your research, please cite the associated publication once it becomes available.
 
-## Acknowledgements
-
-The authors acknowledge the developers of the LUNA16 dataset for making the dataset publicly available for research purposes.
